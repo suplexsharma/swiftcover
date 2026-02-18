@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Swift Cover, Cancellation Protection Plan, Claims Form, Traum Ferienwohnungen">
+<title>Swift Cover Cancellation Claim - Traum Ferienwohnungen</title>
+<link rel="icon" href="https://v.fastcdn.co/u/b33fcfa6/64735306-0-apple-touch-icon-rem.jpg" type="image/jpeg">
+<link href="https://fonts.googleapis.com/css?family=Roboto:400,300,500,700&display=swap" rel="stylesheet">
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0;}
+
+body{
+font-family:'Roboto',Arial,sans-serif;
+background:#fff;
+margin:0;
+padding:0;
+color:#373838;
+font-size:16px;
+line-height:1.4;
+}
+
+.header{
+background:#fbfbfb;
+padding:20px 0;
+text-align:center;
+border-bottom:1px solid #e5e5e5;
+}
+
+.logos{
+display:flex;
+justify-content:center;
+align-items:center;
+gap:30px;
+flex-wrap:wrap;
+}
+
+.logo-swift{
+height:100px;
+}
+
+.logo-traum{
+height:78px;
+}
+
+.container{
+max-width:960px;
+margin:0 auto;
+padding:20px;
+}
+
+.title{
+font-size:2.375rem;
+font-weight:700;
+text-align:center;
+margin:30px 0 20px;
+}
+
+.subtitle{
+font-size:1rem;
+text-align:center;
+margin-bottom:40px;
+line-height:1.625;
+}
+
+.section-title{
+font-size:2.375rem;
+font-weight:700;
+margin:40px 0 30px;
+color:#373838;
+}
+
+.form-group{
+margin-bottom:25px;
+}
+
+label{
+display:block;
+font-weight:500;
+margin-bottom:8px;
+color:#5E6C7B;
+font-size:1rem;
+}
+
+label .required{
+color:#E12627;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="date"],
+select,
+textarea{
+width:100%;
+padding:12px 14px;
+border:1px solid #A3BAC6;
+border-radius:3px;
+font-size:16px;
+font-family:'Roboto',Arial,sans-serif;
+background:#FFFFFF;
+color:#000;
+transition:border-color 0.3s;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+select:focus,
+textarea:focus{
+outline:none;
+border-color:#243DAE;
+}
+
+input::placeholder,textarea::placeholder{
+color:#5E6C7B;
+}
+
+select{
+appearance:none;
+background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath fill='%235d5d5d' d='M0 0l6 8 6-8z'/%3E%3C/svg%3E");
+background-repeat:no-repeat;
+background-position:right 12px center;
+background-size:12px;
+padding-right:35px;
+}
+
+textarea{
+resize:vertical;
+min-height:120px;
+}
+
+.checkbox-group{
+margin:30px 0;
+}
+
+.checkbox-label{
+display:flex;
+align-items:flex-start;
+font-weight:400;
+cursor:pointer;
+line-height:1.5;
+}
+
+input[type="checkbox"]{
+margin-right:10px;
+margin-top:3px;
+width:18px;
+height:18px;
+flex-shrink:0;
+cursor:pointer;
+}
+
+.info-text{
+font-size:1rem;
+color:#37465A;
+margin:30px 0;
+line-height:1.625;
+text-align:center;
+}
+
+.submit-btn{
+width:100%;
+max-width:325px;
+padding:16px 32px;
+background:#373838;
+color:#FFFFFF;
+border:none;
+border-radius:17px;
+font-size:1rem;
+font-weight:700;
+cursor:pointer;
+margin:40px auto;
+display:block;
+transition:background 0.3s;
+}
+
+.submit-btn:hover{
+background:#2a2a2a;
+}
+
+.submit-btn:disabled{
+background:#999;
+cursor:not-allowed;
+}
+
+.success{
+display:none;
+background:#d4edda;
+color:#155724;
+padding:20px;
+border-radius:6px;
+margin:30px 0;
+text-align:center;
+font-size:1.1rem;
+border:1px solid #c3e6cb;
+}
+
+.error{
+color:#E12627;
+font-size:0.875rem;
+margin-top:5px;
+display:none;
+}
+
+.footer{
+background:#fbfbfb;
+padding:30px 20px;
+text-align:center;
+font-size:0.875rem;
+color:#37465A;
+margin-top:60px;
+border-top:1px solid #e5e5e5;
+}
+
+@media(max-width:768px){
+.title{font-size:1.625rem;}
+.section-title{font-size:1.625rem;}
+.subtitle{font-size:1rem;padding:0 15px;}
+.logos{gap:20px;}
+.logo-swift{height:70px;}
+.logo-traum{height:60px;}
+.container{padding:15px;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+<div class="logos">
+<img class="logo-swift" src="https://v.fastcdn.co/t/b33fcfa6/04a557cd/1744706597-64677500-134x100x135x101x1x1-SwiftCover-Final-Log.png" alt="Swift Cover">
+<img class="logo-traum" src="https://v.fastcdn.co/u/b33fcfa6/64730318-0-Traum-Ferienwohnunge.svg" alt="Traum Ferienwohnungen">
+</div>
+</div>
+
+<div class="container">
+
+<h1 class="title">Claims Form</h1>
+
+<p class="subtitle">This website has been set up to enable you to submit your claim data online.<br>
+In order for us to review your claim, please provide us with the following information.</p>
+
+<form id="claimForm">
+
+<h2 class="section-title">Details</h2>
+
+<div class="form-group">
+<label>Country <span class="required">*</span></label>
+<select name="country" required>
+<option value="">-- Please select --</option>
+<option value="United Kingdom">United Kingdom</option>
+<option value="Austria">Austria</option>
+<option value="Belgium">Belgium</option>
+<option value="Croatia">Croatia</option>
+<option value="Czech Republic">Czech Republic</option>
+<option value="Denmark">Denmark</option>
+<option value="France">France</option>
+<option value="Germany">Germany</option>
+<option value="Greece">Greece</option>
+<option value="Italy">Italy</option>
+<option value="Luxembourg">Luxembourg</option>
+<option value="Netherlands">Netherlands</option>
+<option value="Poland">Poland</option>
+<option value="Portugal">Portugal</option>
+<option value="Slovenia">Slovenia</option>
+<option value="Spain">Spain</option>
+<option value="Sweden">Sweden</option>
+<option value="Switzerland">Switzerland</option>
+</select>
+</div>
+
+<div class="form-group">
+<label>Accommodation Agency</label>
+<input type="text" name="accommodation_agency" placeholder="">
+</div>
+
+<h2 class="section-title">Personal Data</h2>
+
+<div class="form-group">
+<label>First Name <span class="required">*</span></label>
+<input type="text" name="first_name" required>
+</div>
+
+<div class="form-group">
+<label>Last Name <span class="required">*</span></label>
+<input type="text" name="last_name" required>
+</div>
+
+<div class="form-group">
+<label>Date of Birth (DD/MM/YYYY) <span class="required">*</span></label>
+<input type="text" name="date_of_birth" placeholder="DD/MM/YYYY" required>
+</div>
+
+<div class="form-group">
+<label>Email <span class="required">*</span></label>
+<input type="email" name="email" required>
+</div>
+
+<div class="form-group">
+<label>Phone Number (with country code)</label>
+<input type="text" name="phone" placeholder="+44">
+</div>
+
+<div class="form-group">
+<label>Full Address <span class="required">*</span></label>
+<textarea name="address" required></textarea>
+</div>
+
+<h2 class="section-title">Booking Details</h2>
+
+<div class="form-group">
+<label>Unique Coverage ID <span class="required">*</span></label>
+<input type="text" name="coverage_id" required>
+</div>
+
+<div class="form-group">
+<label>Destination Country <span class="required">*</span></label>
+<select name="destination_country" required>
+<option value="">-- Please select --</option>
+<option value="United States">United States</option>
+<option value="United Kingdom">United Kingdom</option>
+<option value="Afghanistan">Afghanistan</option>
+<option value="Albania">Albania</option>
+<option value="Algeria">Algeria</option>
+<option value="Andorra">Andorra</option>
+<option value="Angola">Angola</option>
+<option value="Argentina">Argentina</option>
+<option value="Armenia">Armenia</option>
+<option value="Australia">Australia</option>
+<option value="Austria">Austria</option>
+<option value="Azerbaijan">Azerbaijan</option>
+<option value="Bahamas">Bahamas</option>
+<option value="Bahrain">Bahrain</option>
+<option value="Bangladesh">Bangladesh</option>
+<option value="Belarus">Belarus</option>
+<option value="Belgium">Belgium</option>
+<option value="Belize">Belize</option>
+<option value="Bolivia">Bolivia</option>
+<option value="Bosnia and Herzegovina">Bosnia and Herzegovina</option>
+<option value="Brazil">Brazil</option>
+<option value="Bulgaria">Bulgaria</option>
+<option value="Cambodia">Cambodia</option>
+<option value="Canada">Canada</option>
+<option value="Chile">Chile</option>
+<option value="China">China</option>
+<option value="Colombia">Colombia</option>
+<option value="Costa Rica">Costa Rica</option>
+<option value="Croatia">Croatia</option>
+<option value="Cuba">Cuba</option>
+<option value="Cyprus">Cyprus</option>
+<option value="Czech Republic">Czech Republic</option>
+<option value="Denmark">Denmark</option>
+<option value="Dominican Republic">Dominican Republic</option>
+<option value="Ecuador">Ecuador</option>
+<option value="Egypt">Egypt</option>
+<option value="Estonia">Estonia</option>
+<option value="Ethiopia">Ethiopia</option>
+<option value="Finland">Finland</option>
+<option value="France">France</option>
+<option value="Germany">Germany</option>
+<option value="Greece">Greece</option>
+<option value="Hungary">Hungary</option>
+<option value="Iceland">Iceland</option>
+<option value="India">India</option>
+<option value="Indonesia">Indonesia</option>
+<option value="Iran">Iran</option>
+<option value="Iraq">Iraq</option>
+<option value="Ireland">Ireland</option>
+<option value="Israel">Israel</option>
+<option value="Italy">Italy</option>
+<option value="Jamaica">Jamaica</option>
+<option value="Japan">Japan</option>
+<option value="Jordan">Jordan</option>
+<option value="Kazakhstan">Kazakhstan</option>
+<option value="Kenya">Kenya</option>
+<option value="Korea, Republic of">Korea, Republic of</option>
+<option value="Kuwait">Kuwait</option>
+<option value="Latvia">Latvia</option>
+<option value="Lebanon">Lebanon</option>
+<option value="Lithuania">Lithuania</option>
+<option value="Luxembourg">Luxembourg</option>
+<option value="Malaysia">Malaysia</option>
+<option value="Malta">Malta</option>
+<option value="Mexico">Mexico</option>
+<option value="Monaco">Monaco</option>
+<option value="Morocco">Morocco</option>
+<option value="Netherlands">Netherlands</option>
+<option value="New Zealand">New Zealand</option>
+<option value="Norway">Norway</option>
+<option value="Pakistan">Pakistan</option>
+<option value="Panama">Panama</option>
+<option value="Peru">Peru</option>
+<option value="Philippines">Philippines</option>
+<option value="Poland">Poland</option>
+<option value="Portugal">Portugal</option>
+<option value="Qatar">Qatar</option>
+<option value="Romania">Romania</option>
+<option value="Russian Federation">Russian Federation</option>
+<option value="Saudi Arabia">Saudi Arabia</option>
+<option value="Serbia">Serbia</option>
+<option value="Singapore">Singapore</option>
+<option value="Slovakia">Slovakia</option>
+<option value="Slovenia">Slovenia</option>
+<option value="South Africa">South Africa</option>
+<option value="Spain">Spain</option>
+<option value="Sri Lanka">Sri Lanka</option>
+<option value="Sweden">Sweden</option>
+<option value="Switzerland">Switzerland</option>
+<option value="Taiwan">Taiwan</option>
+<option value="Thailand">Thailand</option>
+<option value="Turkey">Turkey</option>
+<option value="Ukraine">Ukraine</option>
+<option value="United Arab Emirates">United Arab Emirates</option>
+<option value="United Kingdom">United Kingdom</option>
+<option value="United States">United States</option>
+<option value="Uruguay">Uruguay</option>
+<option value="Venezuela">Venezuela</option>
+<option value="Vietnam">Vietnam</option>
+</select>
+</div>
+
+<div class="form-group">
+<label>Destination City <span class="required">*</span></label>
+<input type="text" name="destination_city" required>
+</div>
+
+<div class="form-group">
+<label>Booking Date (DD/MM/YYYY) <span class="required">*</span></label>
+<input type="text" name="booking_date" placeholder="DD/MM/YYYY" required>
+</div>
+
+<div class="form-group">
+<label>Arrival Date (DD/MM/YYYY) <span class="required">*</span></label>
+<input type="text" name="arrival_date" placeholder="DD/MM/YYYY" required>
+</div>
+
+<div class="form-group">
+<label>Departure Date (DD/MM/YYYY) <span class="required">*</span></label>
+<input type="text" name="departure_date" placeholder="DD/MM/YYYY" required>
+</div>
+
+<h2 class="section-title">Bank Details</h2>
+
+<div class="form-group">
+<label>Account Holder Name (as per bank records) <span class="required">*</span></label>
+<input type="text" name="account_holder" required>
+</div>
+
+<div class="form-group">
+<label>Bank Name <span class="required">*</span></label>
+<input type="text" name="bank_name" required>
+</div>
+
+<div class="form-group">
+<label>Bank Country <span class="required">*</span></label>
+<select name="bank_country" required>
+<option value="">-- Please select --</option>
+<option value="United Kingdom">United Kingdom</option>
+<option value="Austria">Austria</option>
+<option value="Belgium">Belgium</option>
+<option value="Croatia">Croatia</option>
+<option value="Czech Republic">Czech Republic</option>
+<option value="Denmark">Denmark</option>
+<option value="France">France</option>
+<option value="Germany">Germany</option>
+<option value="Greece">Greece</option>
+<option value="Italy">Italy</option>
+<option value="Luxembourg">Luxembourg</option>
+<option value="Netherlands">Netherlands</option>
+<option value="Poland">Poland</option>
+<option value="Portugal">Portugal</option>
+<option value="Slovenia">Slovenia</option>
+<option value="Spain">Spain</option>
+<option value="Sweden">Sweden</option>
+<option value="Switzerland">Switzerland</option>
+</select>
+</div>
+
+<div class="form-group">
+<label>Account Number</label>
+<input type="text" name="account_number">
+</div>
+
+<div class="form-group">
+<label>Bank Sort Code</label>
+<input type="text" name="sort_code">
+</div>
+
+<div class="form-group">
+<label>IBAN</label>
+<input type="text" name="iban">
+</div>
+
+<div class="form-group">
+<label>SWIFT Code</label>
+<input type="text" name="swift_code">
+</div>
+
+<h2 class="section-title">Claim Details</h2>
+
+<div class="form-group">
+<label>Incident Date (DD/MM/YYYY) <span class="required">*</span></label>
+<input type="text" name="incident_date" placeholder="DD/MM/YYYY" required>
+</div>
+
+<div class="form-group">
+<label>Claim Amount in EUR <span class="required">*</span></label>
+<input type="text" name="claim_amount" placeholder="0.00" required>
+</div>
+
+<div class="form-group">
+<label>Please describe what happened: (max. 10,000 characters) <span class="required">*</span></label>
+<textarea name="description" maxlength="10000" required></textarea>
+</div>
+
+<div class="checkbox-group">
+<label class="checkbox-label">
+<input type="checkbox" name="survey_consent">
+I would like to participate in a survey about my claim experience.
+</label>
+</div>
+
+<div class="checkbox-group">
+<label class="checkbox-label">
+<input type="checkbox" name="declaration" required>
+<span><strong>Declaration:</strong> I agree and hereby declare that all information and documents I have submitted in support of this claim are true and correct to the best of my knowledge and belief. I have not knowingly withheld any information relevant to this claim that would affect a truthful and fair assessment. I will retain all supporting claim documents for at least 30 working days (excluding weekends and bank holidays) after the claim is finalized, as they may be requested for verification purposes. <span class="required">*</span></span>
+</label>
+</div>
+
+<p class="info-text">Please note that after submission of the claim form, an official document confirming your identity and age will be required. This can be, for example, a valid passport or driver's license.</p>
+
+<button type="submit" class="submit-btn" id="submitBtn">Submit Claim</button>
+
+<div class="success" id="successBox">
+✓ Your claim has been successfully submitted. We will contact you shortly.
+</div>
+
+</form>
+
+</div>
+
+<div class="footer">
+<p>&copy; 2026 Swift Cover &amp; Traum Ferienwohnungen. Alle Rechte vorbehalten.</p>
+</div>
+
+<script>
+document.getElementById("claimForm").addEventListener("submit", async function(e){
+e.preventDefault();
+
+const btn = document.getElementById("submitBtn");
+const successBox = document.getElementById("successBox");
+const form = e.target;
+
+btn.disabled = true;
+btn.textContent = "Submitting...";
+
+const formData = new FormData(form);
+const data = {};
+formData.forEach((value, key) => {
+data[key] = value;
+});
+
+try {
+const response = await fetch("http://127.0.0.1:8000/submit", {
+method: "POST",
+headers: {
+"Content-Type": "application/json"
+},
+body: JSON.stringify(data)
+});
+
+if (response.ok) {
+successBox.style.display = "block";
+form.reset();
+window.scrollTo({ top: 0, behavior: "smooth" });
+} else {
+alert("There was a problem submitting your claim. Please try again.");
+}
+} catch (error) {
+console.error("Error:", error);
+alert("There was a connection problem. Please try again later.");
+}
+
+btn.disabled = false;
+btn.textContent = "Submit Claim";
+});
+</script>
+
+</body>
+</html>
